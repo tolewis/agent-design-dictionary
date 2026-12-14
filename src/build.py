@@ -14,9 +14,24 @@ except ImportError:
 SECTIONS = terms1.SECTIONS
 
 BASE = os.path.dirname(os.path.dirname(__file__))
+FONTS = os.path.join(BASE, 'fonts')
 for n in ['Regular', 'Medium', 'SemiBold', 'Bold', 'ExtraBold']:
-    pdfmetrics.registerFont(TTFont('Inter-' + n, f'{BASE}/fonts/Inter-{n}.ttf'))
-pdfmetrics.registerFont(TTFont('Mono', '/usr/share/fonts/truetype/sand-box/google/IBM Plex Mono/IBMPlexMono-Medium.ttf'))
+    pdfmetrics.registerFont(TTFont('Inter-' + n, os.path.join(FONTS, f'Inter-{n}.ttf')))
+
+def _mono_path():
+    candidates = [
+        os.path.join(FONTS, 'IBMPlexMono-Medium.ttf'),
+        '/usr/share/fonts/truetype/sand-box/google/IBM Plex Mono/IBMPlexMono-Medium.ttf',
+    ]
+    for p in candidates:
+        if os.path.isfile(p):
+            return p
+    raise FileNotFoundError(
+        'IBM Plex Mono Medium not found. Place IBMPlexMono-Medium.ttf in fonts/ '
+        '(SIL Open Font License 1.1).'
+    )
+
+pdfmetrics.registerFont(TTFont('Mono', _mono_path()))
 
 PW, PH = letter
 M = 30

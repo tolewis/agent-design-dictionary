@@ -4,16 +4,16 @@ Visual dictionaries of design vocabulary for prompting coding agents and LLMs. B
 
 ## Documents
 
-| Document | Pages | Terms | Sections | PDF |
-|---|---|---|---|---|
-| UI Visual Dictionary | 10 | 156 | 9 | [docs/ui-visual-dictionary.pdf](docs/ui-visual-dictionary.pdf) |
-| Layout Patterns Atlas | 8 | 69 | 8 | [docs/layout-patterns-atlas.pdf](docs/layout-patterns-atlas.pdf) |
-| Typography & Color Dictionary | 9 | 140 | 9 | [docs/typography-color-dictionary.pdf](docs/typography-color-dictionary.pdf) |
-| Motion & Animation Dictionary | 9 | 140 | 9 | [docs/motion-animation-dictionary.pdf](docs/motion-animation-dictionary.pdf) |
-| Agent Architecture Dictionary | 8 | 124 | 8 | [docs/agent-architecture-dictionary.pdf](docs/agent-architecture-dictionary.pdf) |
-| Data Visualization Dictionary | 8 | 124 | 8 | [docs/data-visualization-dictionary.pdf](docs/data-visualization-dictionary.pdf) |
+| Document | Pages | Terms | Sections | PDF | Markdown |
+|---|---|---|---|---|---|
+| UI Visual Dictionary | 10 | 156 | 9 | [docs/ui-visual-dictionary.pdf](docs/ui-visual-dictionary.pdf) | [docs/ui-visual-dictionary.md](docs/ui-visual-dictionary.md) |
+| Layout Patterns Atlas | 8 | 69 | 8 | [docs/layout-patterns-atlas.pdf](docs/layout-patterns-atlas.pdf) | [docs/layout-patterns-atlas.md](docs/layout-patterns-atlas.md) |
+| Typography & Color Dictionary | 9 | 140 | 9 | [docs/typography-color-dictionary.pdf](docs/typography-color-dictionary.pdf) | [docs/typography-color-dictionary.md](docs/typography-color-dictionary.md) |
+| Motion & Animation Dictionary | 9 | 140 | 9 | [docs/motion-animation-dictionary.pdf](docs/motion-animation-dictionary.pdf) | [docs/motion-animation-dictionary.md](docs/motion-animation-dictionary.md) |
+| Agent Architecture Dictionary | 8 | 124 | 8 | [docs/agent-architecture-dictionary.pdf](docs/agent-architecture-dictionary.pdf) | [docs/agent-architecture-dictionary.md](docs/agent-architecture-dictionary.md) |
+| Data Visualization Dictionary | 8 | 124 | 8 | [docs/data-visualization-dictionary.pdf](docs/data-visualization-dictionary.pdf) | [docs/data-visualization-dictionary.md](docs/data-visualization-dictionary.md) |
 
-Markdown companions for each dictionary (text versions for agents without vision) are coming in `docs/`.
+Each PDF has a Markdown companion for agents without vision. It describes every term in plain words: what it is, what it looks like, when to use it, and how it's written in code, plus an alias index. Hand the `.md` file to an agent and it knows what you mean without seeing the PDF.
 
 ### UI Visual Dictionary
 
